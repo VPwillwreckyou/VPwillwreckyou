@@ -1,12 +1,18 @@
-# Hi, I'm Vahagn Papikyan 👋
+<div align="center">
 
-**Software Developer · AI Enthusiast · Technology Builder · Future Computer Scientist**
+[![GitHubCard profile card for VPwillwreckyou](https://githubcard.com/g/p7nkp6wAaRYfjoo0.svg)](https://githubcard.com/VPwillwreckyou/card?utm_source=github&utm_medium=readme)
+
+</div>
+
+# Hi, I'm Vahagn Papikyan ≡ƒæï
+
+**Software Developer ┬╖ AI Enthusiast ┬╖ Technology Builder ┬╖ Future Computer Scientist**
 
 I'm a student developer interested in building intelligent software, AI-powered tools, and technology that solves real problems. I enjoy experimenting with new technologies, engineering ambitious projects, and turning ideas into working products.
 
 ---
 
-## 🚀 Projects
+## ≡ƒÜÇ Projects
 
 | Project | Description | Status |
 |---|---|---|
@@ -14,13 +20,13 @@ I'm a student developer interested in building intelligent software, AI-powered 
 | [Millida Launcher](https://github.com/VPwillwreckyou/Millida-VP-Modpack-AI) | Minecraft web page with AI-powered modpack management | Completed |
 | [Mamba AI](https://github.com/VPwillwreckyou/mamba-ai) | Personal AI assistant web page (local Ollama + cloud providers) | Paused |
 | [Manhunt](https://github.com/VPwillwreckyou/manhunt) | A cross-platform mobile app built with Flutter for Android and iOS. | In planning |
-| [Engineering Bridge](https://github.com/VPwillwreckyou/engineering-bridge) | Web page integration: ChatGPT ↔ OpenCode via MCP tools | Completed |
+| [Engineering Bridge](https://github.com/VPwillwreckyou/engineering-bridge) | Web page integration: ChatGPT Γåö OpenCode via MCP tools | Completed |
 | [Samba & Mamba](https://github.com/VPwillwreckyou/samba-mamba) | 3D Three.js web landing page + React storefront | Completed |
-| [SRM — Social Republic of Midashes](https://github.com/VPwillwreckyou/srm-midashes) | Community web page | Completed |
+| [SRM ΓÇö Social Republic of Midashes](https://github.com/VPwillwreckyou/srm-midashes) | Community web page | Completed |
 
 ---
 
-## 🛠️ Tech Stack
+## ≡ƒ¢á∩╕Å Tech Stack
 
 **Languages:** Java, Python, Rust, JavaScript, TypeScript, C++, C#, HTML, Assembly  
 **Frameworks & Tools:** React, FastAPI, Three.js, HTML/CSS/JS, Git, MCP  
@@ -28,7 +34,7 @@ I'm a student developer interested in building intelligent software, AI-powered 
 
 ---
 
-## 📫 Contact
+## ≡ƒô½ Contact
 
 - **Email:** [papikyanvahagn666@gmail.com](mailto:papikyanvahagn666@gmail.com)
 - **Phone:** +374 55 190685
@@ -36,7 +42,7 @@ I'm a student developer interested in building intelligent software, AI-powered 
 
 ---
 
-## 💼 Services
+## ≡ƒÆ╝ Services
 
 Open to building a web page for you.
 
