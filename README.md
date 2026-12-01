@@ -2,15 +2,11 @@
 
 **Software Developer · AI Enthusiast · Technology Builder · Future Computer Scientist**
 
-I'm a student developer who turns ideas into working software. I build web apps, AI-powered tools, and the occasional ambitious side project — usually by learning whatever the problem demands and shipping something real at the end of it.
+<div align="center">
 
-Right now I'm focused on **AI tooling and web development**: local LLMs, MCP integrations, and interfaces that are fast, clean, and actually useful. I like projects that start as a "what if?" and end up with a live URL.
+![GitHub metrics](/github-metrics.svg)
 
-- 🎯 **Currently building:** [Momentum](https://github.com/VPwillwreckyou/MOMENTUM) — an offline-first goal command center
-- 🧠 **Exploring:** local AI, agentic workflows, and developer tooling
-- 🤝 **Open to:** collaborations, interesting projects, and freelance web work
-
-If you're building something cool, say hi — I'm always up for a good conversation.
+</div>
 
 ---
 
