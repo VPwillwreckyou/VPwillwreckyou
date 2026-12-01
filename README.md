@@ -1,9 +1,3 @@
-<div align="center">
-
-[![GitHubCard profile card for VPwillwreckyou](https://githubcard.com/g/p7nkp6wAaRYfjoo0.svg)](https://githubcard.com/VPwillwreckyou/card?utm_source=github&utm_medium=readme)
-
-</div>
-
 # Hi, I'm Vahagn Papikyan ≡ƒæï
 
 **Software Developer ┬╖ AI Enthusiast ┬╖ Technology Builder ┬╖ Future Computer Scientist**
