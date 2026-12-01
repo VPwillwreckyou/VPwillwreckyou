@@ -10,20 +10,6 @@
 
 ---
 
-## 🚀 Projects
-
-| Project | Description | Status |
-|---|---|---|
-| [Momentum](https://github.com/VPwillwreckyou/MOMENTUM) | Offline-first personal goal command center (web) | In development |
-| [Millida Launcher](https://github.com/VPwillwreckyou/Millida-VP-Modpack-AI) | Minecraft web page with AI-powered modpack management | Completed |
-| [Mamba AI](https://github.com/VPwillwreckyou/mamba-ai) | Personal AI assistant web page (local Ollama + cloud providers) | Paused |
-| [Manhunt](https://github.com/VPwillwreckyou/manhunt) | A cross-platform mobile app built with Flutter for Android and iOS. | In planning |
-| [Engineering Bridge](https://github.com/VPwillwreckyou/engineering-bridge) | Web page integration: ChatGPT ↔ OpenCode via MCP tools | Completed |
-| [Samba & Mamba](https://github.com/VPwillwreckyou/samba-mamba) | 3D Three.js web landing page + React storefront | Completed |
-| [SRM — Social Republic of Midashes](https://github.com/VPwillwreckyou/srm-midashes) | Community web page | Completed |
-
----
-
 ## 🛠️ Tech Stack
 
 **Languages:** Java, Python, Rust, JavaScript, TypeScript, C++, C#, HTML, Assembly  
