@@ -10,14 +10,6 @@
 
 ---
 
-## 🛠️ Tech Stack
-
-**Languages:** Java, Python, Rust, JavaScript, TypeScript, C++, C#, HTML, Assembly  
-**Frameworks & Tools:** React, FastAPI, Three.js, HTML/CSS/JS, Git, MCP  
-**AI / ML:** AI APIs, Local AI models (Ollama), OpenCode
-
----
-
 ## 📫 Contact
 
 - **Email:** [papikyanvahagn666@gmail.com](mailto:papikyanvahagn666@gmail.com)
