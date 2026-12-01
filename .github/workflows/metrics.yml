@@ -29,3 +29,22 @@ jobs:
           plugin_repositories: yes
           plugin_repositories_featured: VPwillwreckyou/MOMENTUM, VPwillwreckyou/Millida-VP-Modpack-AI, VPwillwreckyou/mamba-ai, VPwillwreckyou/manhunt, VPwillwreckyou/engineering-bridge, VPwillwreckyou/samba-mamba, VPwillwreckyou/srm-midashes
           config_timezone: Asia/Yerevan
+          extras_js: |
+            const ns = "http://www.w3.org/1999/xhtml";
+            const wrapper = document.querySelector(".items-wrapper");
+            const section = document.createElementNS(ns, "section");
+            const heading = document.createElementNS(ns, "h2");
+            heading.setAttribute("class", "field");
+            heading.textContent = "🛠️ Tech Stack";
+            section.appendChild(heading);
+            [
+              "Languages: Java, Python, Rust, JavaScript, TypeScript, C++, C#, HTML, Assembly",
+              "Frameworks & Tools: React, FastAPI, Three.js, HTML/CSS/JS, Git, MCP",
+              "AI / ML: AI APIs, Local AI models (Ollama), OpenCode"
+            ].forEach((text) => {
+              const line = document.createElementNS(ns, "div");
+              line.setAttribute("class", "field");
+              line.textContent = text;
+              section.appendChild(line);
+            });
+            wrapper.appendChild(section);
