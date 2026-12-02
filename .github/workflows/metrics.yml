@@ -48,3 +48,61 @@ jobs:
               section.appendChild(line);
             });
             wrapper.appendChild(section);
+
+            const stats = {
+              Java: ["40%", "6.24 MB"],
+              Rust: ["30%", "4.68 MB"],
+              TypeScript: ["14%", "2.18 MB"],
+              CSS: ["5%", "780 kB"],
+              Python: ["4%", "624 kB"],
+              JavaScript: ["3%", "468 kB"],
+              Swift: ["2%", "312 kB"],
+              HTML: ["2%", "312 kB"]
+            };
+            const details = [...document.querySelectorAll("div.field.language.details")];
+            const byName = {};
+            details.forEach((el) => {
+              byName[el.querySelector("div.field").textContent.trim()] = el;
+            });
+            Object.entries(stats).forEach(([name, [percentage, bytes]]) => {
+              const el = byName[name];
+              if (!el) return;
+              const values = el.querySelectorAll("small div");
+              if (values[0]) values[0].textContent = bytes;
+              if (values[1]) values[1].textContent = percentage;
+            });
+            const columns = [...document.querySelectorAll("div.row.fill-width section")];
+            if (columns.length >= 2) {
+              ["Java", "Rust", "TypeScript", "Python"].forEach((name) => columns[0].appendChild(byName[name]));
+              ["CSS", "JavaScript", "Swift", "HTML"].forEach((name) => columns[1].appendChild(byName[name]));
+            }
+            const svgNs = "http://www.w3.org/2000/svg";
+            const bar = document.querySelector("svg.bar");
+            if (bar) {
+              [...bar.querySelectorAll("rect")].forEach((rect) => rect.remove());
+              const mask = document.createElementNS(svgNs, "mask");
+              mask.setAttribute("id", "languages-bar");
+              const background = document.createElementNS(svgNs, "rect");
+              background.setAttribute("x", "0");
+              background.setAttribute("y", "0");
+              background.setAttribute("width", "460");
+              background.setAttribute("height", "8");
+              background.setAttribute("fill", "white");
+              background.setAttribute("rx", "5");
+              mask.appendChild(background);
+              bar.appendChild(mask);
+              let x = 0;
+              Object.entries(stats).forEach(([name, [percentage]]) => {
+                const color = byName[name].querySelector("path").getAttribute("fill");
+                const width = parseFloat(percentage) / 100 * 460;
+                const segment = document.createElementNS(svgNs, "rect");
+                segment.setAttribute("mask", "url(#languages-bar)");
+                segment.setAttribute("x", String(x));
+                segment.setAttribute("y", "0");
+                segment.setAttribute("width", String(width));
+                segment.setAttribute("height", "8");
+                segment.setAttribute("fill", color);
+                bar.appendChild(segment);
+                x += width;
+              });
+            }
