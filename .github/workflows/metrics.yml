@@ -24,7 +24,6 @@ jobs:
           plugin_languages_details: bytes-size, percentage
           plugin_languages_colors: rainbow
           plugin_isocalendar: yes
-          plugin_achievements: yes
           plugin_stars: yes
           plugin_repositories: yes
           plugin_repositories_featured: VPwillwreckyou/MOMENTUM, VPwillwreckyou/Millida-VP-Modpack-AI, VPwillwreckyou/mamba-ai, VPwillwreckyou/manhunt, VPwillwreckyou/engineering-bridge, VPwillwreckyou/samba-mamba, VPwillwreckyou/srm-midashes
