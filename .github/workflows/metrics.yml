@@ -56,13 +56,6 @@ jobs:
             ].forEach(appendLine);
             appendHeading("Most used languages");
             [
-              "Java - 40%",
-              "Rust - 30%",
-              "TypeScript - 14%",
-              "CSS - 5%",
-              "Python - 4%",
-              "JavaScript - 3%",
-              "Swift - 2%",
-              "HTML - 2%"
+              "Java - 40% | Rust - 30% | TypeScript - 14% | CSS - 5% | Python - 4% | JavaScript - 3% | Swift - 2% | HTML - 2%"
             ].forEach(appendLine);
             wrapper.appendChild(section);
